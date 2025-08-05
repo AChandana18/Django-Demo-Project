@@ -1,0 +1,20 @@
+<h3>Welcome to my Home Page</h3>
+<!-- <a href="{% url 'aboutus' %}">About us</a><br>
+<a href="{% url 'contactus' %}">Contact us</a><br>
+<a href="{% url 'servicepage' %}">Service page</a><br>
+Name = {{name}}<br>
+Roll No= {{stud_id}}<br>
+College= {{college}}<br>
+EMail= {{email}} -->
+
+<form action="{% url 'si' %}" method="POST">
+    {% csrf_token %}
+    <form action="/action_page.php" method="get">
+    <label for="fname">Principle</label>
+    <input type="text" id="fname" name="principle"><br><br>
+    <label for="lname">Rate:</label>
+    <input type="text" id="lname" name="rate"><br><br>
+    <label for="lname">Time:</label>
+    <input type="text" id="lname" name="time"><br><br>
+    <input type="submit" value="Submit">
+</form>
